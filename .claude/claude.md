@@ -1,0 +1,1 @@
+Make sure to document every steps with diagrams and test in another md file but not directly on readme.md
