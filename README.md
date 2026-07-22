@@ -80,6 +80,10 @@ streamlit run dashboard/app.py
 dashboard on `localhost:8501`. Running `uvicorn` directly serves the API on
 `localhost:8000` (the dashboard's default).
 
+## Screenshots
+
+Sample screenshots of the running dashboard are in the [sample](sample/) folder.
+
 ## Example API call
 
 ```bash
